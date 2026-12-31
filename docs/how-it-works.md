@@ -30,6 +30,14 @@ You investigate:
 
 **The worlds** are real machines, isolated from everything else. Each has its own theme, people and kind of puzzle. A world stays closed until the story reaches it.
 
+## A real ship
+
+This is the ship of our player, who built it with an AI assistant and keeps improving it. It is a 3D cockpit in a web page. The screens read the radio, the gauges move and the coffee is always hot.
+
+[![A green cockpit with screens, switches, a plant and a steaming mug](../media/ship.gif)](../media/ship.mp4)
+
+Here the radio is off, so the screens show no signal and no secrets.
+
 ## The ship grows with the game
 
 The radio publishes a list of what a ship should be able to do. When a new feature arrives, the list gets longer:
