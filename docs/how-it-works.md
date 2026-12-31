@@ -8,6 +8,14 @@
 4. You hack it, learn something and find a flag.
 5. You send the flag by radio. The story moves, and something new opens.
 
+A character calls:
+
+![Two characters talk about harbor lights that went out at midnight](../media/call.gif)
+
+You investigate:
+
+![A terminal shows a log, a file that everyone can read, and the flag](../media/investigate.gif)
+
 ## The parts
 
 **The radio** is a web API and the heart of the game. It knows where you are, what you have solved and who wants to talk to you. Everything else reads its state from there.
