@@ -26,8 +26,17 @@ We built one at home for a single player, who is still playing it. This reposito
 4. [Make your own](docs/make-your-own.md)
 5. [Set it up for a young player](docs/for-young-players.md)
 
+## About the pictures and the film
+
+The places and the two characters come from the game we made at home. The dialogue, the puzzle and the alarm in the film were written for this page, so they spoil nothing.
+
+- The pictures were made with AI image tools.
+- The characters are layered 2D drawings that we animate in the browser. Their mouths follow the volume of the voice.
+- The voices are synthetic, made with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), an open model (Apache 2.0).
+- The film was assembled with a web page, Playwright and FFmpeg.
+
 ## License
 
-The text is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it, change it and share it, with credit. If you make a game from it, open an issue and tell us about it.
+The text, pictures and film are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it, change it and share it, with credit. If you make a game from it, open an issue and tell us about it.
 
 Written with help from an AI assistant.
