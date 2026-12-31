@@ -20,7 +20,11 @@ You investigate:
 
 **The radio** is a web API and the heart of the game. It knows where you are, what you have solved and who wants to talk to you. Everything else reads its state from there.
 
+![The hangar, with a small ship and a workbench](../media/hangar.jpg)
+
 **The ship** belongs to the player. It starts almost empty and shows whatever the player teaches it to show: position, messages, alarms, a map.
+
+![The dock of the station, with a ship at the gate](../media/dock.jpg)
 
 **The station** is a website where you meet characters, take jobs and spend what you earn. You find its address inside the game, once you have docked.
 
