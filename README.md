@@ -1,5 +1,9 @@
 # Living CTF
 
+[![A round space station with a market, a garden and a landing deck](media/station.jpg)](media/living-ctf.mp4)
+
+**Watch it (67 seconds):** [with voices](media/living-ctf.mp4) or [without voices](media/living-ctf-no-voice.mp4). Both have subtitles.
+
 A concept for an interactive hacking game that you set up for a young person. They learn by living in the story.
 
 A normal CTF (capture the flag) is a list of puzzles: solve one, paste the flag, take the next. In a living CTF the player is the pilot of a ship. The ship talks to the world through a real API, and the player builds it. People call on the radio, places open as the story moves, and hacking is how you help them.
