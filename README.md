@@ -1,15 +1,15 @@
 # Living CTF
 
-A concept for a hacking game that teaches by letting you live in it.
+A concept for an interactive hacking game that you set up for a young person. They learn by living in the story.
 
-A normal CTF (capture the flag) is a list of puzzles: solve one, paste the flag, take the next. In a living CTF you are the pilot of a ship. Your ship talks to the world through a real API, and you build that ship yourself. People call you on the radio, places open as the story moves, and hacking is how you help them.
+A normal CTF (capture the flag) is a list of puzzles: solve one, paste the flag, take the next. In a living CTF the player is the pilot of a ship. The ship talks to the world through a real API, and the player builds it. People call on the radio, places open as the story moves, and hacking is how you help them.
 
 We built one at home for a single player, who is still playing it. This repository describes the idea so that others can make their own. It has no code and no spoilers from our game.
 
 ## What is different
 
-- **You build your own interface.** The game gives you an API, not a finished app. Your ship is a small program that you write and keep improving.
-- **Commands are real.** You move by sending an HTTP request that you typed, so you learn APIs by using them.
+- **Players build their own interface.** The game gives them an API, not a finished app. The ship is a small program that they write and keep improving.
+- **Commands are real.** Players move by typing an HTTP request, so they learn APIs by using them.
 - **Flags change the world.** A solved puzzle opens a place, changes a conversation or brings a new call.
 - **It is made for someone.** The story and the difficulty can follow one player or a small group.
 - **AI helps you build, not cheat.** The player can build the ship with an AI assistant, but the assistant does not solve the puzzles.
@@ -20,6 +20,7 @@ We built one at home for a single player, who is still playing it. This reposito
 2. [How it teaches](docs/teaching.md)
 3. [A small example](docs/example.md)
 4. [Make your own](docs/make-your-own.md)
+5. [Set it up for a young player](docs/for-young-players.md)
 
 ## License
 
