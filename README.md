@@ -30,13 +30,14 @@ We built one at home for a single player, who is still playing it. This reposito
 
 The places and the two characters come from the game we made at home. The dialogue, the puzzle and the alarm in the film were written for this page, so they spoil nothing.
 
-- The pictures were made with AI image tools.
+- The green cockpit is the ship built by our player. It is their work, shown here as an example.
+- The other pictures were made with AI image tools.
 - The characters are layered 2D drawings that we animate in the browser. Their mouths follow the volume of the voice.
 - The voices are synthetic, made with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), an open model (Apache 2.0).
 - The film was assembled with a web page, Playwright and FFmpeg.
 
 ## License
 
-The text, pictures and film are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it, change it and share it, with credit. If you make a game from it, open an issue and tell us about it.
+Except for the green cockpit, which belongs to the player who built it, the text, pictures and film are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it, change it and share it, with credit. If you make a game from it, open an issue and tell us about it.
 
 Written with help from an AI assistant.
