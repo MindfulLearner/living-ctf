@@ -36,6 +36,8 @@ The radio publishes a list of what a ship should be able to do. When a new featu
 
 The ship compares itself with the list. If something is missing, it can show an emergency: red lights, a siren and a message that says what to build. A software update becomes part of the story, and the player has a reason to write code.
 
+![A red alarm says that a part is missing. The player adds it and the alarm stops](../media/alarm.gif)
+
 ## Characters and events
 
 - Characters have voices, and they react when you solve something near them.
