@@ -1,0 +1,35 @@
+# How the game works
+
+## The loop
+
+1. A character calls on the radio and needs help.
+2. You fly there by sending a command from your ship.
+3. You look around, talk to people and find the machine to investigate.
+4. You hack it, learn something and find a flag.
+5. You send the flag by radio. The story moves, and something new opens.
+
+## The parts
+
+**The radio** is a web API and the heart of the game. It knows where you are, what you have solved and who wants to talk to you. Everything else reads its state from there.
+
+**The ship** belongs to the player. It starts almost empty and shows whatever the player teaches it to show: position, messages, alarms, a map.
+
+**The station** is a website where you meet characters, take jobs and spend what you earn. You find its address inside the game, once you have docked.
+
+**The worlds** are real machines, isolated from everything else. Each has its own theme, people and kind of puzzle. A world stays closed until the story reaches it.
+
+## The ship grows with the game
+
+The radio publishes a list of what a ship should be able to do. When a new feature arrives, the list gets longer:
+
+```json
+{"id": "alarms", "door": "GET /status", "what": "Show the hull and any active alarm."}
+```
+
+The ship compares itself with the list. If something is missing, it can show an emergency: red lights, a siren and a message that says what to build. A software update becomes part of the story, and the player has a reason to write code.
+
+## Characters and events
+
+- Characters have voices, and they react when you solve something near them.
+- Sometimes two characters talk to each other, and a call invites you to come and listen.
+- A person can act as game master, sending a call or starting an emergency at the right moment.
